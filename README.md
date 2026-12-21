@@ -14,10 +14,10 @@
 ## Ecosystem Screenshots
 
 <p align="center">
-  <img src="docs/pool_home.png" alt="Bloc Nero Official Pool & Explorer" width="820" />
+  <img src="docs/blocnero_pool_hero.png" alt="Bloc Nero Official Pool & Explorer" width="820" />
 </p>
 <p align="center">
-  <img src="docs/coin_hub.png" alt="Bloc Nero Coin Hub & Architecture" width="820" />
+  <img src="docs/blocnero_coin_hub.png" alt="Bloc Nero Coin Hub & Architecture" width="820" />
 </p>
 <p align="center">
   <img src="docs/fantasyminer_cyber_gui.png" alt="FantasyMiner Cyber GUI & Telemetry" width="820" />
