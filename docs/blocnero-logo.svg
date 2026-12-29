@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240">
+  <defs><clipPath id="lc2"><circle cx="120" cy="120" r="88"/></clipPath></defs>
+  <rect width="880" height="240" rx="28" fill="#0E1015"/>
+  <g clip-path="url(#lc2)">
+    <polygon points="220,10 20,230 -40,230 -40,-40 220,-40" fill="#F26822"/>
+    <polygon points="220,10 280,10 280,280 20,280 20,230" fill="#4D4D4D"/>
+  </g>
+  <g transform="translate(32,32) scale(0.176)">
+    <path fill="#fff" fill-rule="evenodd" d="
+      M433,96 H567 V210 H662 L718,266 V396 L666,448 L742,524 V734 L686,790 H567 V904 H433 V790 H304 V210 H433 Z
+      M434,324 V444 H568 L592,420 V348 L568,324 Z
+      M434,556 V676 H590 L616,650 V582 L590,556 Z"/>
+  </g>
+  <text x="242" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="4" fill="#FFFFFF">BLOC<tspan fill="#F26822">NERO</tspan></text>
+</svg>
