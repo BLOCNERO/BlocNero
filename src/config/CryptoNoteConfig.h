@@ -46,7 +46,7 @@ const uint64_t LWMA_2_DIFFICULTY_BLOCK_INDEX_V2              = 1;
 const unsigned EMISSION_SPEED_FACTOR                         = 23; // ~5.66 BCN initial block reward
 static_assert(EMISSION_SPEED_FACTOR <= 8 * sizeof(uint64_t), "Bad EMISSION_SPEED_FACTOR");
 
-/* Premine amount: 2,500,000.0000 BCN (5% of 50M supply) */
+/* Fair launch: GENESIS_COINBASE_TX_HEX below has 0 active premine */
 const uint64_t GENESIS_BLOCK_REWARD                          = UINT64_C(25000000000);
 
 /* How to generate a premine:
