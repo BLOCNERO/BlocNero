@@ -54,7 +54,6 @@
 ## Official Pool, Explorer & Community
 
 - **Official Pool, Coin Hub & Block Explorer:** https://blocnero.com/
-- **Mining Room (Play & Earn):** https://room.blocnero.com/
 - **Exchange (`BCN/USDT`):** https://market.korsh.org/trade/BCN_USDT
 - **Official Discord:** https://discord.gg/SDTnQbExd7
 - **Pool Fee & Payouts:** **`1%`** fee • Automatic payouts every minute (`>= 10.00 BCN`)
@@ -64,7 +63,6 @@
   - GPU / High Rig: `stratum.blocnero.com:9999` (Diff `50,000`)
   - High Diff: `stratum.blocnero.com:5555` (Diff `3,000`)
   - **SOLO Mining (`2%` fee):** `stratum.blocnero.com:7777`
-  - **MultiPool (`1%` fee):** `XMR` (`:4455`), `ZMR` (`:4456`), `CCX` (`:4457`), `ZEPH` (`:4458`), `PRL` (`:4459`)
   - **Party Squad Mode:** pass `-p party_YOURSQUAD` to share rewards with your squad
 
 ---
