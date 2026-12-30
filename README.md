@@ -7,8 +7,8 @@
 **Privacy Proof-of-Work Cryptocurrency • RandomX (`rx/0`) from Block 1 • Mandatory Mixin ≥ 3 • LWMA-2**
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-orange.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Algorithm: RandomX](https://img.shields.io/badge/PoW-RandomX%20(rx%2F0)-f26822.svg)](https://blocuniversalpool.duckdns.org/#coin)
-[![Pool: Official](https://img.shields.io/badge/Official%20Pool-1%25%20Fee-22c55e.svg)](https://blocuniversalpool.duckdns.org/)
+[![Algorithm: RandomX](https://img.shields.io/badge/PoW-RandomX%20(rx%2F0)-f26822.svg)](https://blocnero.com/#coin)
+[![Pool: Official](https://img.shields.io/badge/Official%20Pool-1%25%20Fee-22c55e.svg)](https://blocnero.com/)
 [![Discord](https://img.shields.io/badge/Discord-Community-5865F2.svg)](https://discord.gg/SDTnQbExd7)
 
 ## Ecosystem Screenshots
@@ -46,20 +46,25 @@
 | **Block Maturity** | `60` blocks |
 | **Max Supply / Precision** | `50,000,000.0000 BCN` (`4` decimal places, `10,000` atomic units) |
 | **Initial Block Reward** | `~5.66 BCN` (`EMISSION_SPEED_FACTOR = 23`) |
-| **Premine / Fair Launch** | `0%` Active Premine - Block 0 in `Currency.cpp#L105` inherited the byte-for-byte 2018 upstream [`furiousteam/BLOC` genesis blob](https://github.com/furiousteam/BLOC/blob/master/src/CryptoNoteCore/Currency.cpp#L105) (`d0c758...`, permanently unspendable burn; `0 BCN` in any BLOCNERO wallet, `45,000,000 BCN` effective mineable supply) |
+| **Premine / Fair Launch** | **`0% Active Premine`** (single source of truth in `CryptoNoteConfig.h` & `Currency.cpp`, verifiable 2018 upstream BLOC genesis) |
 | **Default Ports** | P2P `2182` • Daemon RPC `2186` • Wallet RPC `8170` |
 
 ---
 
 ## Official Pool, Explorer & Community
 
-- **Official Pool, Coin Hub & Block Explorer:** https://blocuniversalpool.duckdns.org/
+- **Official Pool, Coin Hub & Block Explorer:** https://blocnero.com/
+- **Mining Room (Play & Earn):** https://room.blocnero.com/
+- **Exchange (`BCN/USDT`):** https://market.korsh.org/trade/BCN_USDT
 - **Official Discord:** https://discord.gg/SDTnQbExd7
-- **Pool Fee & Payouts:** **`1%`** fee • Automatic payouts every 15 minutes (`>= 10.00 BCN`)
-- **Stratum Mining Ports:**
-  - Low CPU / Mobile: `blocuniversalpool.duckdns.org:4444` (Diff `500`)
-  - Desktop / CPU: `blocuniversalpool.duckdns.org:6666` (Diff `10,000`)
-  - GPU / High Rig: `blocuniversalpool.duckdns.org:9999` (Diff `215,000`)
+- **Pool Fee & Payouts:** **`1%`** fee • Automatic payouts every minute (`>= 10.00 BCN`)
+- **Stratum Mining Host:** `stratum.blocnero.com` *(legacy `blocuniversalpool.duckdns.org` remains 100% online for existing miners)*
+  - Low CPU / Mobile: `stratum.blocnero.com:4444` (Diff `500`)
+  - Desktop / CPU: `stratum.blocnero.com:6666` (Diff `20,000`)
+  - GPU / High Rig: `stratum.blocnero.com:9999` (Diff `50,000`)
+  - High Diff: `stratum.blocnero.com:5555` (Diff `3,000`)
+  - **SOLO Mining (`2%` fee):** `stratum.blocnero.com:7777`
+  - **MultiPool (`1%` fee):** `XMR` (`:4455`), `ZMR` (`:4456`), `CCX` (`:4457`), `ZEPH` (`:4458`), `PRL` (`:4459`)
   - **Party Squad Mode:** pass `-p party_YOURSQUAD` to share rewards with your squad
 
 ---
@@ -71,7 +76,7 @@ Download `BLOCNERO-GUI-Miner` from [Releases](https://github.com/BLOCNERO/BlocNe
 
 **Pool Mining (CPU + NVIDIA CUDA):**
 ```bash
-fantasyminer -a rx/0 -o blocuniversalpool.duckdns.org:6666 -u YOUR_BCN_WALLET_ADDRESS -p worker1 --huge-pages --cuda
+fantasyminer -a rx/0 -o stratum.blocnero.com:6666 -u YOUR_BCN_WALLET_ADDRESS -p worker1 --huge-pages --cuda
 ```
 
 **SOLO Daemon Mining (`0%` fee):**
@@ -86,6 +91,8 @@ fantasyminer --daemon --daemon-poll-interval=1000 -a rx/0 -o 127.0.0.1:2186 -u Y
 - **`BLOCNERO-v3.5.1.4`** — `BLOCNEROd` (Node Daemon), `BLOCNERO-service` (Wallet RPC), `BLOCNEROWallet` (CLI Wallet)
 - **`BLOCNERO-Wallet-v3.6.0`** — Desktop Electron GUI Wallet with integrated miner & explorer links
 - **`BLOCNERO-GUI-Miner-v3.5.1.4`** — Graphical Miner pre-configured for Bloc Nero (`rx/0`) with bundled `FantasyMiner`
+- **`BLOCNERO-Mobile-Miner-v3.6.1.apk`** — Official Android Mobile Miner (`RandomX rx/0`, `--randomx-mode=light`, pre-configured for `blocuniversalpool.duckdns.org:4444`):
+  - **Supported phones:** **Android 7.0+ (`minSdk 24`)**, universal APK with both **`arm64-v8a`** (modern 64-bit phones) and **`armeabi-v7a`** (older 32-bit phones / phone farms).
 
 ---
 
