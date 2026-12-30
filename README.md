@@ -46,7 +46,7 @@
 | **Block Maturity** | `60` blocks |
 | **Max Supply / Precision** | `50,000,000.0000 BCN` (`4` decimal places, `10,000` atomic units) |
 | **Initial Block Reward** | `~5.66 BCN` (`EMISSION_SPEED_FACTOR = 23`) |
-| **Genesis Reserve (Premine)** | `5%` (`2,500,000.0000 BCN` for exchange listings, liquidity & development) |
+| **Premine / Fair Launch** | `0%` Active Premine (`GENESIS_COINBASE_TX_HEX` = `23.8418 BCN` on unspendable template pubkey; `0 BCN` spendable at genesis, `45,000,000 BCN` effective mineable supply) |
 | **Default Ports** | P2P `2182` • Daemon RPC `2186` • Wallet RPC `8170` |
 
 ---
